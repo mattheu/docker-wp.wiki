@@ -8,6 +8,10 @@ Things I did:
     * For tests in the project root (www) `docker-compose run --rm php run-my-tests-script.sh`
     * For tests in a theme or plugin: `docker-compose run --rm -w /var/www/html/wp-content/plugins/my-plugin php ./bin/run-my-tests-script.sh`
 
+## Notes
+
+* In this example the test suite uses the single database in the `db` container. Which would be the same database as your local environment. But this is OK because it uses a different db prefix (`wptest_`). 
+
 ### Example bash script for running tests.
 
 ```bash
